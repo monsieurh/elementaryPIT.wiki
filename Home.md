@@ -17,3 +17,6 @@ Great. Either through adding the right PPA, downloading a .deb file or compiling
 
 # I'm done coding !
 Create a submit a [pull request](https://github.com/monsieurh/elementaryPIT/pulls). If you're unfamiliar with it, read the useful [github documentation on pull requests](https://help.github.com/articles/creating-a-pull-request/)
+
+# Contact
+You can hangout out, ask questions and else on [irc](https://webchat.freenode.net/?channels=elementary), [Gitter](https://gitter.im/elementaryPIT/Lobby) and [Reddit/r/elementaryos](https://www.reddit.com/r/elementaryos)
