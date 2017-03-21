@@ -14,3 +14,6 @@ Let's discuss it, if we agree on this as a community, great, let's use this !
 
 ### No
 Great. Either through adding the right PPA, downloading a .deb file or compiling from source, that'll be a nice addition to ePIT !
+
+# I'm done coding !
+Create a submit a [pull request](https://github.com/monsieurh/elementaryPIT/pulls). If you're unfamiliar with it, read the useful [github documentation on pull requests](https://help.github.com/articles/creating-a-pull-request/)
